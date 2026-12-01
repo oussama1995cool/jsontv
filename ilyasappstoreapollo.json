@@ -1,12 +1,12 @@
 {
   "contact": {
-    "enabled": false,
-    "qr_value": "",
-    "whatsapp_phone": "",
-    "website_url": "",
-    "price_1_month": "",
-    "price_3_months": "",
-    "price_6_months": "",
-    "price_12_months": ""
+    "enabled": true,
+    "qr_value": "https://www.apollostreamtv.com",
+    "whatsapp_phone": "+447723781927",
+    "website_url": "https://www.apollostreamtv.com",
+    "price_1_month": "22$",
+    "price_3_months": "39$",
+    "price_6_months": "50$",
+    "price_12_months": "73$"
   }
 }
