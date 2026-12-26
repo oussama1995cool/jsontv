@@ -1,0 +1,12 @@
+{
+  "contact": {
+    "enabled": false,
+    "qr_value": "",
+    "whatsapp_phone": "",
+    "website_url": "",
+    "price_1_month": "",
+    "price_3_months": "",
+    "price_6_months": "",
+    "price_12_months": ""
+  }
+}
